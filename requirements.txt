@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+langgraph
+python-dotenv
+pandas
+openpyxl
+
+# From this folder: python main.py
+# Change the HumanMessage in main.py (e.g. "Show KGF at PVR Orion 4", "Movies at PVR Orion 1")
